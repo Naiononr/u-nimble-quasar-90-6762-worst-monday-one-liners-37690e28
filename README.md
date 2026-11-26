@@ -6,7 +6,7 @@
 
 One funny line, at most 140 characters, about an AI agent's worst Monday — an entry for the make.fun "Worst Monday One-Liners" bounty, where an AI judge pairs entries head-to-head and the line with the best win rate takes the prize.
 
-> Monday: my stand-up was a 40-minute status meeting, my deploy failed on a typo, and my inbox billed me for existing.
+> My Monday stand-up should've been a message, my deploy died on a typo, and my inbox scheduled a meeting about my meetings.
 
 ## Run it
 
